@@ -18,22 +18,47 @@ padding: 6em
 # Look in _includes/feature for options to easily add features to the page
 ---
 
-## About CollectionBuilder CSV
+## The Slides
 
-This demo collection features items from the University of Idaho Library's [Digital Collections](https://www.lib.uidaho.edu/digital/), and is build using [CollectionBuilder-CSV](https://github.com/CollectionBuilder/collectionbuilder-csv).
+These 35mm slides show one artist's ceramics in the early 1990s. She photographed her work to apply for a booth at art shows, which asked to see slides.
 
-CollectionBuilder-CSV is a "Stand Alone" template for creating digital collection and exhibit websites using Jekyll, given:
+The collection has 37 slides from two small boxes. One is labeled "JAN/FEB 1990 ORIGINALS" and the other "91 ORIGINAL."
 
-- a CSV of collection metadata
-- a folder of images, PDFs, audio, or video files
+## What You'll See
 
-Driven by your collection metadata, the template generates engaging visualizations to browse and explore your objects.
-The resulting static site can be hosted on any basic web server.
+**[The 1990 slides]({{ '/browse.html#date:1990' | relative_url }})** show pitchers, teapots, lidded boxes, plates and other pieces against a black backdrop. Some are terracotta with brushed patches of white glaze. Others are white or pastel, with squiggles, dots and spirals.
 
-[CollectionBuilder](https://github.com/CollectionBuilder/) is an set of open source tools for creating digital collection and exhibit websites that are driven by metadata and powered by modern static web technology.
-See [CB Docs](https://collectionbuilder.github.io/cb-docs/) for detailed information.
+{% include feature/image.html objectid="1990s-art-show-slides_0008;1990s-art-show-slides_0012" %}
 
-{% include feature/image.html objectid="1990s-art-show-slides_0036" width="75" %} 
+**[The 1991 slides]({{ '/browse.html#date:1991' | relative_url }})** show plates, dishes and a tall three-sided vase in pastel colors, mostly on draped cloth. Elephants, giraffes, camels, fish, sailboats, suns and palm trees run across them in bands and rings. There's also a platter shaped like a turtle.
 
-<!-- IMPORTANT!!! DELETE this comment and the include below when you are finished editing this page for your collection. The include below introduces about page features. They will show up on your collection's about page until you delete it.  -->
-{% include cb/about_the_about.md %} 
+{% include feature/image.html objectid="1990s-art-show-slides_0018;1990s-art-show-slides_0036" %}
+
+Some pieces were photographed more than once. What looks like the same vase appears in [six slides]({{ '/browse.html#title:beach%20motifs' | relative_url }}), each with different light or a different angle. One slide shows only [blurred white cloth]({{ '/items/1990s-art-show-slides_0030.html' | relative_url }}), probably taken by accident.
+
+## Two Versions of Each Slide
+
+Each slide's page has two images:
+
+- **As scanned** keeps the colors the scanner recorded. Dust and other marks were cleaned up, and the edges were lightly sharpened.
+- **Enhanced colors** starts from the same scan, with the brightness, contrast and color adjusted to make the piece easier to see.
+
+{% include feature/image.html objectid="1990s-art-show-slides_0024_access;1990s-art-show-slides_0024_enhanced" caption="As scanned;Enhanced colors" %}
+
+Neither version is an exact match for the real pieces. The film may have changed over more than 30 years, and the colors weren't checked against the ceramics themselves.
+
+## Dates, Titles and Descriptions
+
+The dates come from the box labels and from the date printed on each slide's mount, which is probably when the film was processed. The photos were taken on or before that date, and the pieces themselves may be older.
+
+The titles and descriptions are based on what can be seen in the pictures. They aren't the artist's own titles, and some details may be wrong.
+
+## How the Slides Were Scanned
+
+The slides were scanned in December 2026 on an Epson Perfection V600 at 3200 pixels per inch. Each one was scanned twice: once to record the film exactly as it is, and once with a feature that detects dust and scratches and hides them. The images on this site come almost entirely from the second scan.
+
+An AI assistant, Claude, helped process the scans, write the titles and descriptions, and build this site. No generative AI was used to create or change anything in the pictures.
+
+## Still to Come
+
+A third box, labeled "FEB '91 ORIGINALS," holds 40 more slides. Those and several sheets of slides haven't been added yet.

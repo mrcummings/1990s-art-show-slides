@@ -42,3 +42,22 @@
     }
   }
 }
+
+/* Item pages, "multiple" template: show the images side by side (two per row)
+   when the window is wide enough, otherwise in a column. */
+@media (min-width: 992px) {
+  .text-center:has(> .mb-4 > .gallery-img) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 1.5rem;
+
+    > .mb-4 {
+      flex: 0 0 calc(50% - 0.75rem);
+    }
+    // timeline and download buttons stay on their own row below
+    > .my-2 {
+      flex: 0 0 100%;
+    }
+  }
+}

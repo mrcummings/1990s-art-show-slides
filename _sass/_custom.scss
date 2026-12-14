@@ -2,3 +2,43 @@
     Put your custom SCSS here! 
     This allows you to override any CollectionBuilder or Bootstrap CSS without modifying the base theme files directly.
 */
+
+/* Browse page: uniform item cards.
+   Every image area has the shape of a portrait 35mm slide (2:3). Landscape photos
+   are centered in it, with equal black bars above and below. */
+#browseItems {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-rows: 1fr; // every row is as tall as the tallest card
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  @media (min-width: 992px) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .item {
+    width: auto; // the grid sets the column widths
+  }
+  .card {
+    height: 100%;
+  }
+  .card-img-top {
+    aspect-ratio: 2 / 3;
+    object-fit: contain;
+    background-color: #000;
+  }
+  // line up "View Full Record" along the bottom of the cards
+  .card-body {
+    display: flex;
+    flex-direction: column;
+
+    hr {
+      margin-top: auto;
+    }
+    > .btn {
+      align-self: center;
+    }
+  }
+}

@@ -810,7 +810,19 @@ function sorting(jsonObject, keyToSortBy) {
         let y = b[keyToSortBy];
         if (typeof x === 'string') x = x.toUpperCase();
         if (typeof y === 'string') y = y.toUpperCase();
-        return (x == null) ? 1 : (y == null) ? -1 : (x < y) ? -1 : (x > y) ? 1 : 0;
+        const result = (x == null) ? 1 : (y == null) ? -1 : (x < y) ? -1 : (x > y) ? 1 : 0;
+        // Custom: slides sharing a date sort by mount number (numerically), then objectid,
+        // so each processing batch shows in the order the lab numbered it.
+        if (result === 0 && keyToSortBy === 'date') {
+            const mx = parseInt(a.mount_number, 10), my = parseInt(b.mount_number, 10);
+            if (!isNaN(mx) || !isNaN(my)) {
+                if (isNaN(mx)) return 1;
+                if (isNaN(my)) return -1;
+                if (mx !== my) return mx - my;
+            }
+            return a.id < b.id ? -1 : a.id > b.id ? 1 : 0;
+        }
+        return result;
     });
 }
 

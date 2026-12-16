@@ -1,5 +1,6 @@
 field,display_name,btn,hidden,sort_name,facet_name
 date,Date,,,Date Created
+mount_number,Mount Number,,,
 description,,,true,
 creator,Creator,,,
 subject,,true
